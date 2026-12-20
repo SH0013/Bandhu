@@ -1,0 +1,81 @@
+# Environment & secrets
+.env
+.env.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Local data & audio artifacts (keep structure, ignore runtime binaries/audios)
+data/bandhu_store.db
+data/output_audio/
+data/audio_output/
+data/test_audio/
+data/training_dataset/
+*.index
+*.wav
+*.mp3
+*.opus
+*.m4a
+*.ogg
+!data/reference_audio/
+data/dataset_index.json
+data/metadata.csv
+
+# Chat text exports and persona audio (protect personal data & binary weights)
+data/**/chat_exports/
+data/**/reference_audio/
+data/**/*.txt
+!data/sample_chats/*.txt
+data/personas/*.txt
+data/personas/**/chat_exports/
+data/personas/**/reference_audio/
+
+# Claude/Anthropic local config
+.claude/
+
+# Byte-compiled
+*.pyc
+
+# Local Agents & Scratchpads
+.agents/
+.claude-flow/
+.swarm/
+.mcp.json
+PRIVATE_DO_NOT_PUSH.md
+CLAUDE.md
+DEVPOST_REVIEW_REPORT.md
+DEVPOST_FINAL_SUBMISSION_REPORT.md
+_*.py
+_*.ps1
+*.bat
+verify.ps1
+verify_changes.py
+
+# Local development environment and generated personal data
+.venv/
+data/personas/
+data/*.db*
